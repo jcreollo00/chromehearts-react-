@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chrome Hearts</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Courier New', monospace;
+      background-color: #f5f5f5;
+    }
+    
+    .navbar-custom {
+      background-color: transparent;
+      border-bottom: none;
+      padding: 20px 0;
+    }
+    
+    .chrome-cross {
+      font-size: 2rem;
+      color: #000;
+      text-decoration: none;
+    }
+    
+    .dropdown-menu {
+      background-color: rgba(255, 255, 255, 0.95);
+      border: 1px solid #e0e0e0;
+    }
+    
+    .hero-section {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      z-index: -1;
+    }
+    
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .content-section {
+      margin-top: 50vh;
+      background-color: rgba(245, 245, 245, 0.95);
+      padding: 60px 0;
+    }
+    
+    .product-card {
+      background-color: transparent;
+      border: 1px solid #000;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 30px;
+      transition: transform 0.3s;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .product-card h5 {
+      font-size: 1rem;
+      letter-spacing: 1px;
+      margin-top: 15px;
+    }
+    
+    footer {
+      background-color: transparent;
+      padding: 20px 0;
+      border-top: none;
+      position: relative;
+      width: 100%;
+    }
+    
+    .footer-links {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 15px;
+      flex-wrap: wrap;
+    }
+    
+    .footer-links a {
+      color: #000;
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      transition: opacity 0.3s;
+    }
+    
+    .footer-links a:hover {
+      opacity: 0.6;
+    }
+    
+    .footer-social {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    
+    .footer-social a {
+      color: #000;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .footer-copyright {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #666;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Background (Full Screen) -->
+  <section class="hero-section">
+    <img src="chromeback.png.webp" alt="Chrome Hearts Background" class="hero-image">
+  </section>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container-fluid px-4 position-relative">
+      <!-- Left: Chrome Cross Icon with Dropdown -->
+      <div class="navbar-brand dropdown">
+        <a href="#" class="chrome-cross dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          ✤
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">JEWELRY</a></li>
+          <li><a class="dropdown-item" href="#">EYEWEAR</a></li>
+          <li><a class="dropdown-item" href="#">APPAREL</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" href="#">ACCESSORIES</a></li>
+          <li><a class="dropdown-item" href="#">FURNITURE</a></li>
+        </ul>
+      </div>
+      
+      <!-- Center: Logo -->
+      <div class="position-absolute top-50 start-50 translate-middle">
+        <a href="#">
+          <img src="Chrome-Hearts-Logo-PNG-Pic.png" alt="Chrome Hearts Logo" style="height: 220px;">
+        </a>
+      </div>
+      
+      <!-- Right: Login and Bag -->
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="#">LOGIN</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="#">/ BAG 0</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Featured Collections Section -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="text-center mb-5" style="letter-spacing: 2px; font-weight: bold;">FEATURED COLLECTIONS</h2>
+      
+      <div class="row">
+        <div class="col-md-4">
+          <div class="product-card">
+            <div style="height: 300px; background-color: #e0e0e0; display: flex; align-items: center; justify-content: center;">
+              <i class="bi bi-gem" style="font-size: 4rem; color: #666;"></i>
+            </div>
+            <h5 class="mt-3">JEWELRY</h5>
+            <p style="font-size: 0.85rem; color: #666;">Handcrafted sterling silver pieces</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="product-card">
+            <div style="height: 300px; background-color: #e0e0e0; display: flex; align-items: center; justify-content: center;">
+              <i class="bi bi-sunglasses" style="font-size: 4rem; color: #666;"></i>
+            </div>
+            <h5 class="mt-3">EYEWEAR</h5>
+            <p style="font-size: 0.85rem; color: #666;">Iconic frames & sunglasses</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="product-card">
+            <div style="height: 300px; background-color: #e0e0e0; display: flex; align-items: center; justify-content: center;">
+              <i class="bi bi-bag" style="font-size: 4rem; color: #666;"></i>
+            </div>
+            <h5 class="mt-3">LEATHER GOODS</h5>
+            <p style="font-size: 0.85rem; color: #666;">Premium bags & accessories</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container-fluid px-4">
+      <div class="row align-items-center">
+        <!-- Left: Footer Links -->
+        <div class="col-md-6">
+          <div class="footer-links justify-content-start">
+            <a href="#">TERMS</a>
+            <a href="#">CA SUPPLY CHAIN ACT</a>
+            <a href="#">PRIVACY</a>
+          </div>
+        </div>
+        
+        <!-- Right: More Links -->
+        <div class="col-md-6">
+          <div class="footer-links justify-content-end">
+            <a href="#">GENERAL</a>
+            <a href="#">CONTACT</a>
+            <a href="#">US 🇺🇸</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Center: Social Media -->
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </div>
+      
+      <!-- Copyright (Centered) -->
+      <div class="row">
+        <div class="col-12">
+          <p class="footer-copyright mb-0">© 2025 CHROME HEARTS LLC. ALL RIGHTS RESERVED</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
